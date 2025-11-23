@@ -2,6 +2,8 @@
 
 为 `VitePress` 站点引入 [51.la](https://v6.51.la/) 的网站数据统计能力。
 
+源代码来自：https://github.com/ATQQ/sugar-blog/tree/master/packages/vitepress-plugin-51la
+
 ![](https://cdn.upyun.sugarat.top/mdImg/sugar/f0793f6be7da88ea7ccbfcccfef7aa9e)
 
 ## Usage
