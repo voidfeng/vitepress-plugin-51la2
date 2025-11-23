@@ -1,0 +1,45 @@
+{
+  "name": "vitepress-plugin-51la2",
+  "version": "0.1.0",
+  "description": "vitepress plugin, 51.LA网站统计V6",
+  "author": "sugar",
+  "license": "MIT",
+  "homepage": "https://github.com/voidfeng/vitepress-plugin-51la2.git",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voidfeng/vitepress-plugin-51la2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/voidfeng/vitepress-plugin-51la2/issues"
+  },
+  "keywords": [
+    "vitepress",
+    "plugin",
+    "51",
+    "51la",
+    "网站数据统计",
+    "网站统计"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "npx tsup src/index.ts --dts --watch --format esm,cjs --external vitepress",
+    "build": "npx tsup src/index.ts --dts --format esm,cjs --external vitepress --silent"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^5",
+    "vitepress": "2.0.0-alpha.15"
+  }
+}
